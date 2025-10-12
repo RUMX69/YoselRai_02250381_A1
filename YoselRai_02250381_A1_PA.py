@@ -185,6 +185,14 @@ def string_reverser_word_count():
         print(f"Error: please check your internet connection and try again.")'''
 
 def specific_word_counter():
+    """
+    Count occurrences of specific words in a local text file.
+
+    Reads the file 'text.txt' from the current directory and counts how many times
+    the words 'is', 'are', 'has', and 'have' appear (case-insensitive).
+    Prints the count for each word. If the file cannot be read, prints an error message.
+    """
+    
     try:
         swords = ["is", "are", "has", "have"]
         iss = 0
