@@ -102,7 +102,7 @@ def rock_paper_scissors_game():
 def display_game_menu():
     """Displays the games menu"""
     print("\n" + "="*150)
-    print("Select a game (1-3):")
+    print("Select a game (1-2):")
     print("1. Guess Number Game")
     print("2. Rock Paper Scissors Game")
     print("3. Exit program")
